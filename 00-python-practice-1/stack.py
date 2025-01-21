@@ -27,8 +27,10 @@ class Stack:
     def pop(self):
         """Remove and return the item at the top of the stack."""
         if not self.is_empty():
+            item=self._top.item
             self._top = self._top.next
             self._size -= 1
+            return item
 
     def __len__(self):
         """Return the number of items in the stack."""
