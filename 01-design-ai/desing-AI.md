@@ -67,7 +67,7 @@ The reimagined system would create more equitable insurance access by:
 This reimagined approach transforms insurance from a purely risk-based system to one that actively promotes health equity while maintaining financial sustainability. It recognizes that improving community health outcomes ultimately benefits both insurers and insured populations.
 #GRAPHS
 ##Before
-  mermaid
+ ```mermaid
 graph TD
     A[Historical Claims Data] --> B[Insurance AI System]
     C[Demographic Data] --> B
@@ -77,14 +77,14 @@ graph TD
     G[Regulatory Requirements] --> B
     H[Market Competition] --> B
     style B fill:#f9f,stroke:#333,stroke-width:4px
+```
 ##After
-      mermaid
+   ```mermaid
 graph TD
     A[Community Health Data] --> B[Equitable Insurance AI]
     C[Social Determinants] --> B
     D[Prevention Metrics] --> B
     B --> E[Fair Risk Assessment]
-    B --> F[Community-Adjusted Pricing]
     G[Ethics Framework] --> B
-    H[Community Feedback] --> B
     style B fill:#9f9,stroke:#333,stroke-width:4px
+```
