@@ -340,6 +340,8 @@ There are several parts to this assignment:
 2. The pizza builder design doc
     - Include the `sandwich_design.pdf` in your repo directory
 
+Place all of these files in the top-level of your 02-cogsys1 directory
+
 
 ## Grading
 This assignment has some fairly straightforward grading (some partial credit is implicit)
