@@ -1,6 +1,6 @@
 # Learning to use Python ACT-R through developing models
 
-For this assignment, we are going to use the <a href="https://cld5070.github.io/cmpsc497-fa23/help/Introduction_to_ACT-R/">Python ACT-R</a> Cognitive Architecture to build a cognitive model
+For this assignment, we are going to use the <a href="https://cld5070.github.io/cmpsc497-sp25/help/Introduction_to_ACT-R/">Python ACT-R</a> Cognitive Architecture to build a cognitive model
 
 <div align="center" style="margin-bottom: 20px;"> <img src="imgs/actr1.png" style="height: 300px;"/><br />
 	Figure 1: A high-level view of ACT-R, from (Dancy et al., 2015)</div>
@@ -325,7 +325,7 @@ I list the artifacts I expect to see at the end of this section.
 #### Stage 3 - Get the model completed!
 Well now it's time to pull everything together and see what you come up with!
 - Use your initial designs to guide your code. Pay attention to the code provided for clues on how to make things work.
-	- In addition to asking me, don't forget to check the [Python ACT-R website](../help/Introduction_to_ACT-R) to gain a deeper understanding of how it works!
+	- In addition to asking me, don't forget to check the [Python ACT-R website](https://cld5070.github.io/cmpsc497-sp25/help/Introduction_to_ACT-R) to gain a deeper understanding of how it works!
 
 - Your task is to get your vacuum to accomplish a Swirl Pattern to try and clean the room, and to trace the wall if it encounters a wall while completing the swirl pattern.
 	- If you have the time and are looking for an extra challenge, you can see if you can get your vacuum cleaner to implement the Full implementation of the Roomba alg (implementing straight random strategies mentioned in the linked article)
