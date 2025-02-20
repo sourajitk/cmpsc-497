@@ -24,7 +24,7 @@ There are two types of statements that will get printed out in this case:
 - Once all ingredients are placed, the pizza is "cooked" and outputted.
 
 ### Flowchart
-| <img src="https://raw.githubusercontent.com/Dancy-PSU-Courses/cmpsc497--sourajitk/refs/heads/main/02-cogsys1/imgs/Flowchart.jpg?token=GHSAT0AAAAAAC5X4RQADFMMH7V6DFNYZ5WQZ5WZN7Q" width="1250"/> |
+| <img src="https://raw.githubusercontent.com/Dancy-PSU-Courses/cmpsc497--sourajitk/refs/heads/main/02-cogsys1/imgs/Flowchart.jpg?token=GHSAT0AAAAAAC5X4RQAEWDRP3BG6HMCYAKCZ5WZ5KQ" width="1250"/> |
 |:------------------------------------------------------------------:|
 | *Figure 1: Paravision’s ranking of facial recognition accuracy.*    |
 
