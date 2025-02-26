@@ -2,7 +2,7 @@
 
 **Remember that you should be making changes in your own repo (e.g., `cmpsc497-sp25-assignments-cld5070`) and NOT the main assignment repo. If the sync doesn't work, you may need to copy the new assignment folder from the main assignment repo to your own, reach out.**
 
-For this assignment, we are, once again, going to use the <a href="{{ site.baseurl }}/help/Introduction to ACT-R/">Python ACT-R</a> Cognitive Architecture to build a few cognitive models
+For this assignment, we are, once again, going to use the <a href="https://cld5070.github.io/cmpsc497-sp25/help/Introduction to ACT-R/">Python ACT-R</a> Cognitive Architecture to build a few cognitive models
 
 ## Make sure you activate your venv & now reinstall python_actr
 
