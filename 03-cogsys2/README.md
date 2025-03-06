@@ -1,6 +1,6 @@
 # ACT-R Agent Simulations: Pizza Builder and Vacuum Cleaner
 
-This repository contains two Python ACT-R simulations: a pizza-building agent (`pizza_dm.py`) and a vacuum-cleaning agent (`vacuumAgent.py`). Both gave me some experience using and understaing declarative memory programs using the ACTR library.We use declarative memory to store and retrieve sequential information.  The `prev` and `next` slots are used for representing the order of ingredients.
+This repository contains two Python ACT-R simulations: a pizza-building agent (`pizza_dm.py`) and a vacuum-cleaning agent (`vacuumAgent.py`). Both gave me some experience using and understaing declarative memory programs using the ACTR library. I use declarative memory to store and retrieve sequential information.  The `prev` and `next` slots are used for representing the order of ingredients.
 
 ## PizzaBuilder Agent 
 

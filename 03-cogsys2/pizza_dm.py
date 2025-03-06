@@ -2,6 +2,7 @@ import python_actr
 from python_actr.actr import *
 from python_actr.actr.hdm import *
 
+
 class PizzaBuilder_DM(ACTR):
     goal = Buffer()
     retrieval = Buffer()
@@ -9,7 +10,7 @@ class PizzaBuilder_DM(ACTR):
     my_pizza = []
 
     def cook_pizza(self, pizza_ingred):
-        return ("_".join(pizza_ingred))
+        return "_".join(pizza_ingred)
 
     # Initializes the declarative memory with pizza ingredient sequences.
     def init():
@@ -19,14 +20,14 @@ class PizzaBuilder_DM(ACTR):
         DM_module.add("prev:mozzarella next:pepperoni")
         DM_module.add("prev:pepperoni next:onion")
         DM_module.add("prev:onion next:done")
-        
+
         # BBQ pizza path
         DM_module.add("prev:crust next:bbq")
         DM_module.add("prev:bbq next:cheddar")
         DM_module.add("prev:cheddar next:bacon")
         DM_module.add("prev:bacon next:onion")
         DM_module.add("prev:onion next:done")
-        
+
         # Set initial goal
         goal.set("build_pizza")
 
@@ -43,19 +44,21 @@ class PizzaBuilder_DM(ACTR):
     # Adds the retrieved ingredient to the pizza and sets the goal to query for the next ingredient,
     # but only if the retrieved ingredient is not 'done'.
     def add_ingredient(goal="retrieve prev:?last", retrieval="prev:?last next:?next"):
-        #We rely on the retrieval buffer.
-        if next != 'done':
+        # We rely on the retrieval buffer.
+        if next != "done":
             my_pizza.append(next)
             goal.set("query prev:?next")
 
     # Sets the goal to cook the pizza when the retrieved ingredient is 'done'.
     def finish_adding(goal="retrieve prev:?last", retrieval="prev:?last next:done"):
-         goal.set("cook_pizza")
+        goal.set("cook_pizza")
 
     # Handles retrieval failures by setting the goal to cook the pizza (as a fallback).
-    def retrieval_failed(goal="retrieve prev:?last", DM_module="error:True"): # Keep this
+    def retrieval_failed(
+        goal="retrieve prev:?last", DM_module="error:True"
+    ):  # Keep this
         goal.set("cook_pizza")
-            
+
     # Cooks the pizza and prints the result, then stops the ACT-R model.
     def cook_pizza_step(goal="cook_pizza"):
         my_pizza = self.cook_pizza(my_pizza)
