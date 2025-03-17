@@ -120,3 +120,6 @@ dmypy.json
 build/
 dist/
 dist/*
+**/python_actr/
+python_actr/
+my_env/
