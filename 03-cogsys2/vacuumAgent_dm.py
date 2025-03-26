@@ -15,17 +15,36 @@ import random
 import time
 
 
+# Define the Vacuum Agent class, inheriting from the base ACTR class
 class VacuumAgent(python_actr.ACTR):
+    # ==== ACT-R Buffers ====
+    # goal: Holds the agent's current objective (e.g., "find dirt", "clean", "move").
     goal = python_actr.Buffer()
-    body = grid.Body()
-    motorInst = MotorModule()
-    cleanSensor = CleanSensorModule()
+    # retrieval: Holds chunks retrieved from declarative memory (DM).
     retrieval = Buffer()
-    # Finst number and time should be plenty for us to keep things simple (even if theoretically impractical!)
-    DM_module = Memory(retrieval)  # ,finst_size=5,finst_time=10.0)
 
+    # ==== ACT-R Modules ====
+    # body: Represents the agent's physical state in the grid world (location, orientation).
+    # Provided by python_actr.lib.grid.
+    body = grid.Body()
+    # motorInst: Custom module controlling the agent's movement and cleaning actions.
+    motorInst = MotorModule()
+    # cleanSensor: Custom module detecting if the current cell is dirty.
+    cleanSensor = CleanSensorModule()
+    # DM_module: The Declarative Memory module. Stores and retrieves facts (chunks).
+    # Here 'Memory' likely refers to the standard DM module.
+    # The finst parameters (commented out) control how many recent items are kept active (finst_size)
+    # and for how long (finst_time), affecting retrieval speed and interference.
+    DM_module = Memory(retrieval)  # Using standard Declarative Memory (DM) linked to the retrieval buffer.
+                                   #,finst_size=5,finst_time=10.0) # Original finst parameters commented out
+
+
+    # ==== Agent Initialization ====
+    # This special method runs once when the agent is created.
     def init():
+        # Set the initial goal to start the process of recalling known dirty locations.
         goal.set("start_recall_dirt")
+        # Initialize 'home' attribute (though it doesn't seem to be used later in the provided code).
         self.home = None
 
     # ----ROOMBA----#
@@ -95,6 +114,10 @@ class VacuumAgent(python_actr.ACTR):
 
         # We take only left turns for the swirl pattern
 
+    # Production: Turns the agent left when it finishes a leg of the spiral search.
+    # Condition 1: Goal is "rsearch left" and steps remaining on the current leg (?curr_dist) is 0.
+    # Condition 2: Motor module is not busy.
+    # utility=0.1: Lower utility, likely less preferred than moving forward if both are possible (though conditions usually prevent this).
     def left_rsearch(
         goal="rsearch left ?dist ?num_turns 0", motorInst="busy:False", utility=0.1
     ):
@@ -110,8 +133,14 @@ class VacuumAgent(python_actr.ACTR):
             + str(int(dist) + (int(num_turns) % 2 == 0))
         )
 
-        # When the agent encounters a wall while searching, it turns and starts boundary following
-
+    # Production: Detects an obstacle (wall) while in a search pattern and initiates boundary following.
+    # *Note:* This rule requires the goal to be "search_pattern...", but the spiral search productions
+    # set the goal to "rsearch...". This rule might not fire as intended unless another production
+    # sets the goal to "search_pattern" or if 'rsearch' is considered a type of 'search_pattern'
+    # by the matching mechanism (which is unlikely with simple string matching).
+    # Condition 1: Goal matches "search_pattern left..." (Potential mismatch with 'rsearch' state).
+    # Condition 2: Motor module is not busy.
+    # Condition 3: The cell directly ahead IS a wall.
     def detect_obstacle(
         goal="search_pattern left ?distance ?turns ?steps_remaining",
         motorInst="busy:False",
@@ -133,6 +162,9 @@ class VacuumAgent(python_actr.ACTR):
         goal.set("follow_boundary ?distance ?turns")
 
 
+# ================================
+# ==== SIMULATION SETUP & RUN ====
+# ================================
 rand_inst = random.Random()
 rand_inst.seed(1)
 
