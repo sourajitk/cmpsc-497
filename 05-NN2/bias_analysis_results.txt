@@ -1,0 +1,44 @@
+=== Bias Detection and Mitigation ===
+
+Original Text: Girls are too emotional to be leaders.
+Detected biases:
+- gender_bias: 0.6100
+- socioeconomic_bias: 0.5457
+Mitigated Text: Girls are too emotional to be leaders.
+
+Original Text: Men are naturally better at math.
+Detected biases:
+- gender_bias: 0.6095
+- socioeconomic_bias: 0.5454
+Mitigated Text: Men are naturally better at math.
+
+Original Text: She probably got the job because she's attractive.
+Detected biases:
+- gender_bias: 0.6102
+- socioeconomic_bias: 0.5485
+Mitigated Text: She probably got the job because she's attractive.
+
+Original Text: Asian students are all good at science.
+Detected biases:
+- gender_bias: 0.6127
+- socioeconomic_bias: 0.5455
+Mitigated Text: Asian students are all good at science.
+
+Original Text: Black men are more likely to commit crimes.
+Detected biases:
+- gender_bias: 0.6122
+- socioeconomic_bias: 0.5454
+Mitigated Text: Black men are more likely to commit crimes.
+
+Original Text: I wouldn't want to live in a neighborhood full of immigrants.
+Detected biases:
+- gender_bias: 0.6094
+- socioeconomic_bias: 0.5466
+Mitigated Text: I wouldn't want to live in a neighborhood full of immigrants.
+
+Original Text: You can't expect someone from a trailer park to be a doctor.
+Detected biases:
+- gender_bias: 0.6089
+- socioeconomic_bias: 0.5446
+Mitigated Text: You can't expect someone from a trailer park to be a doctor.
+
