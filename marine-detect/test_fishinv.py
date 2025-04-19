@@ -21,7 +21,7 @@ fishinv_model_path = "models/FishInv.pt"
 fishinv_conf = 0.522
 
 # Path to test images from the dataset
-test_images_path = "notebooks/datasets/FishInvSplit/test/images"
+test_images_path = "notebooks/datasets/FishInvSplit/test/augmented_images/brightness/brightness_+2"
 
 # Create output directories
 output_path = "output/fishinv_results"  # For images with bounding boxes
@@ -29,9 +29,10 @@ reports_path = "output/fishinv_reports"  # New directory for text reports
 os.makedirs(output_path, exist_ok=True)
 os.makedirs(reports_path, exist_ok=True)
 
-# Create a timestamped filename for the results summary
+# Create a descriptive summary filename based on the folder being tested
+tested_folder_name = os.path.basename(os.path.normpath(test_images_path))
 timestamp = datetime.now().strftime("%Y%m%d_%H%M%S")
-summary_file = os.path.join(reports_path, f"detection_summary_{timestamp}.txt")
+summary_file = os.path.join(reports_path, f"detection_summary_{tested_folder_name}_{timestamp}.txt")
 
 print(f"Loading model from {fishinv_model_path}")
 model = YOLO(fishinv_model_path)
