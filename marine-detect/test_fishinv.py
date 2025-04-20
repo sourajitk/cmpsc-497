@@ -21,7 +21,7 @@ fishinv_model_path = "models/FishInv.pt"
 fishinv_conf = 0.522
 
 # Path to test images from the dataset
-test_images_path = "notebooks/datasets/FishInvSplit/test/augmented_images/brightness/brightness_+2"
+test_images_path = "notebooks/datasets/FishInvSplit/test/images"
 
 # Create output directories
 output_path = "output/fishinv_results"  # For images with bounding boxes
