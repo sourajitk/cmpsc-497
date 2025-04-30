@@ -10,9 +10,7 @@ brightness_levels = [1.3, 1.5, 0.7]  # 1.0 is original
 contrast_levels = [1.5, 0.5]  # >1 is high contrast, <1 is low
 color_filters = ['grayscale', 'sepia', 'blue']
 jpeg_qualities = [90, 70, 50]
-rotations = [-30, -15, 15, 30, 90]
-crops = [0.1, 0.2]  # fraction to crop
-resize_ratios = [0.5]
+
 
 def ensure_dir(path):
     os.makedirs(path, exist_ok=True)
@@ -87,31 +85,6 @@ def process_images(input_dir, output_dir):
             ensure_dir(out_dir)
             cv2.imwrite(str(out_dir / fname), image, [cv2.IMWRITE_JPEG_QUALITY, quality])
 
-        # 7. Rotation
-        h, w = image.shape[:2]
-        center = (w // 2, h // 2)
-        for angle in rotations:
-            out_dir = output_dir / 'rotation' / f'rot_{angle}'
-            ensure_dir(out_dir)
-            matrix = cv2.getRotationMatrix2D(center, angle, 1.0)
-            rotated = cv2.warpAffine(image, matrix, (w, h))
-            cv2.imwrite(str(out_dir / fname), rotated)
-
-        # 8. Cropping
-        for crop in crops:
-            out_dir = output_dir / 'crop' / f'crop_{int(crop*100)}'
-            ensure_dir(out_dir)
-            ch, cw = int(h * crop), int(w * crop)
-            cropped = image[ch:h-ch, cw:w-cw]
-            cv2.imwrite(str(out_dir / fname), cropped)
-
-        # 9. Resize
-        for r in resize_ratios:
-            out_dir = output_dir / 'resize' / f'resize_{int(r*100)}'
-            ensure_dir(out_dir)
-            down = cv2.resize(image, (0, 0), fx=r, fy=r)
-            up = cv2.resize(down, (w, h))
-            cv2.imwrite(str(out_dir / fname), up)
 
 if __name__ == "__main__":
     input_directory = "notebooks/datasets/FishInvSplit/test/images"      # <-- Replace with your input folder
