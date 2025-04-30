@@ -1,0 +1,19 @@
+report,images_path,total_images,with_detections,no_detections,total_detections,detection_rate
+detection_summary_brightness_0.7_20250420_161308,notebooks/datasets/FishInvSplit/test/augmented_images/brightness/brightness_0.7,344,305,39,667,0.8866
+"detection_summary_blur_(3, 3)_20250419_122954","notebooks/datasets/FishInvSplit/test/augmented_images/blur/blur_(3, 3)",344,302,42,652,0.8779
+detection_summary_jpeg_30_20250420_161918,notebooks/datasets/FishInvSplit/test/augmented_images/compression/jpeg_30,344,296,48,586,0.8605
+detection_summary_noise_20_20250420_163825,notebooks/datasets/FishInvSplit/test/augmented_images/noise/noise_20,344,272,72,456,0.7907
+detection_summary_brightness_+2_20250419_155556,notebooks/datasets/FishInvSplit/test/augmented_images/brightness/brightness_+2,344,304,40,647,0.8837
+detection_summary_contrast_0.5_20250420_162451,notebooks/datasets/FishInvSplit/test/augmented_images/contrast/contrast_0.5,344,303,41,652,0.8808
+detection_summary_noise_10_20250420_163604,notebooks/datasets/FishInvSplit/test/augmented_images/noise/noise_10,344,296,48,566,0.8605
+detection_summary_jpeg_50_20250420_162152,notebooks/datasets/FishInvSplit/test/augmented_images/compression/jpeg_50,344,302,42,620,0.8779
+detection_summary_images_20250419_131041,notebooks/datasets/FishInvSplit/test/images,344,302,42,676,0.8779
+detection_summary_brightness_+1_20250419_124158,notebooks/datasets/FishInvSplit/test/augmented_images/brightness/brightness_+1,344,305,39,667,0.8866
+detection_summary_blue_20250420_163000,notebooks/datasets/FishInvSplit/test/augmented_images/filters/blue,344,304,40,678,0.8837
+detection_summary_jpeg_10_20250420_161617,notebooks/datasets/FishInvSplit/test/augmented_images/compression/jpeg_10,344,215,129,377,0.625
+detection_summary_sepia_20250420_163355,notebooks/datasets/FishInvSplit/test/augmented_images/filters/sepia,344,291,53,514,0.8459
+"detection_summary_blur_(5, 5)_20250419_123311","notebooks/datasets/FishInvSplit/test/augmented_images/blur/blur_(5, 5)",344,301,43,623,0.875
+detection_summary_contrast_1.5_20250420_162723,notebooks/datasets/FishInvSplit/test/augmented_images/contrast/contrast_1.5,344,306,38,641,0.8895
+detection_summary_grayscale_20250420_163156,notebooks/datasets/FishInvSplit/test/augmented_images/filters/grayscale,344,298,46,587,0.8663
+detection_summary_noise_30_20250420_164014,notebooks/datasets/FishInvSplit/test/augmented_images/noise/noise_30,344,224,120,327,0.6512
+"detection_summary_blur_(7, 7)_20250419_123616","notebooks/datasets/FishInvSplit/test/augmented_images/blur/blur_(7, 7)",344,295,49,597,0.8576
