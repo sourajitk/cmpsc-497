@@ -11,7 +11,6 @@ contrast_levels = [1.5, 0.5]  # >1 is high contrast, <1 is low
 color_filters = ['grayscale', 'sepia', 'blue']
 jpeg_qualities = [90, 70, 50]
 
-
 def ensure_dir(path):
     os.makedirs(path, exist_ok=True)
 
@@ -87,6 +86,6 @@ def process_images(input_dir, output_dir):
 
 
 if __name__ == "__main__":
-    input_directory = "notebooks/datasets/FishInvSplit/test/images"      # <-- Replace with your input folder
+    input_directory = "notebooks/datasets/FishInvSplit/test/images" 
     output_directory = "augmented_images/"
     process_images(input_directory, output_directory)
