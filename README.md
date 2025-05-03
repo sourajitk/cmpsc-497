@@ -110,7 +110,7 @@ This script compiles results from multiple test runs into consolidated CSV files
 python scripts/summarize_detection.py
 ```
 
-## Link to our presentation
+## Link to our submission assets
 [FINAL PPT](https://pennstateoffice365-my.sharepoint.com/:p:/g/personal/acz5164_psu_edu/EcQAV6rGZRJJgMGvpOOszqcBtMzNcRhZ12X2ibeMEcvyzg?e=SPQo9b)
-[FINAL REPORT](https://github.com/Dancy-PSU-Courses/cmpsc-497-spring-2025-final-project-environment-1/blob/main/docs/ResearchReport.pdf)
-[SOCIAL ARTIFACT](https://github.com/Dancy-PSU-Courses/cmpsc-497-spring-2025-final-project-environment-1/blob/main/docs/SocialMediaArtifact.pdf)
+</br>[FINAL REPORT](https://github.com/Dancy-PSU-Courses/cmpsc-497-spring-2025-final-project-environment-1/blob/main/docs/ResearchReport.pdf)
+</br>[SOCIAL ARTIFACT](https://github.com/Dancy-PSU-Courses/cmpsc-497-spring-2025-final-project-environment-1/blob/main/docs/SocialMediaArtifact.pdf)
