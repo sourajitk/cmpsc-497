@@ -112,3 +112,5 @@ python scripts/summarize_detection.py
 
 ## Link to our presentation
 [FINAL PPT](https://pennstateoffice365-my.sharepoint.com/:p:/g/personal/acz5164_psu_edu/EcQAV6rGZRJJgMGvpOOszqcBtMzNcRhZ12X2ibeMEcvyzg?e=SPQo9b)
+[FINAL REPORT](https://github.com/Dancy-PSU-Courses/cmpsc-497-spring-2025-final-project-environment-1/blob/main/docs/ResearchReport.pdf)
+[SOCIAL ARTIFACT](https://github.com/Dancy-PSU-Courses/cmpsc-497-spring-2025-final-project-environment-1/blob/main/docs/SocialMediaArtifact.pdf)
